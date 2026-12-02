@@ -38,6 +38,13 @@ Open Bloom in your browser to start a topic course or ask questions as you read 
 
 This repository is the open-source edition. Use it as a skill in your terminal or run the web app yourself.
 
+## Learn agent engineering
+
+The [free eight-lesson course](https://bloomtutor.app/courses/anthropic-engineering?utm_source=github&utm_medium=referral&utm_campaign=agent_practice_readme) covers context engineering, tools, memory, and agent evaluations. You can read it without an account.
+
+- [Context engineering exercise](https://gist.github.com/Li-Evan/f446963af2d113a5ae0cce33833b1107) — write a handoff that preserves the facts an agent needs after a context reset.
+- [Agent evaluation worksheet](https://gist.github.com/Li-Evan/a11667169bd2d9fc7081a2e041b1d41e) — score two support-ticket runs against the saved results, then check your answers.
+
 ## Two Ways to Use the Open-Source Edition
 
 | Mode | Setup | Best for |
