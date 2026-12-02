@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <em>AI 读懂你真实的理解程度，再为你一个人定制下一篇课文。<br>源自 Bloom 的 2σ 研究：一对一辅导 = 冲进前 2%。</em>
+  <em>用提问和反馈改变下一课。</em>
 </p>
 
 <p align="center">
@@ -25,20 +25,20 @@
 </p>
 
 <p align="center">
-  <a href="https://bloomtutor.app"><strong>🌐 官网</strong></a> · <a href="https://chromewebstore.google.com/detail/bloom-web-clipper-save-pa/jhkhmidaakaibdbgmnpmlbbgpfofbgei?hl=en"><strong>🧩 Chrome 插件</strong></a> · 简体中文 · <a href="./README.md">English</a>
+  <a href="https://bloomtutor.app/zh?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=bloomtutor_readme"><strong>在线试用 Bloom</strong></a> · <a href="https://bloomtutor.app/zh/courses/anthropic-engineering/1?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=bloomtutor_readme"><strong>免登录读一课</strong></a> · <a href="https://chromewebstore.google.com/detail/bloom-web-clipper-save-pa/jhkhmidaakaibdbgmnpmlbbgpfofbgei">Chrome 插件</a>
 </p>
 
 <p align="center">
-  <a href="https://bloomtutor.app"><img src="assets/hero.png" alt="Bloom — 从平均水平到前 2%" width="820"></a>
+  简体中文 · <a href="./README.md">English</a>
 </p>
 
 ---
 
-1984 年，教育心理学家 Benjamin Bloom 发现：接受**一对一导师指导**的学生，成绩比传统课堂学生高出 **2 个标准差（+2σ）**——直接跃升到**前 2%**。Bloom 称之为"2 Sigma Problem"：效果已被证明，但私人导师太贵、无法规模化。
+在浏览器打开 Bloom，就能按主题开课，或带着自己手上的资料边读边问。公共课可以直接读。
 
-**Bloom 用 AI 解决这个问题。** 它生成结构化大纲，逐篇递送课文，读取你的批注和反馈，然后根据你的实际理解水平定制下一篇——就像一个真正的导师一样。
+下面是 Bloom 的开源版。你可以在终端安装 Skill，也可以自己部署网页版。
 
-## 两种使用方式
+## 开源版的两种用法
 
 | 方式 | 配置 | 适合 |
 |------|------|------|

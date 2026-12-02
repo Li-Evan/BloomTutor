@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <em>Your AI reads how you actually learn — and teaches the next lesson just for you.<br>Built on Bloom's 2-Sigma research: 1-on-1 tutoring = top 2%.</em>
+  <em>Ask about any passage and shape the next lesson with your feedback.</em>
 </p>
 
 <p align="center">
@@ -25,20 +25,20 @@
 </p>
 
 <p align="center">
-  <a href="https://bloomtutor.app"><strong>🌐 Website</strong></a> · <a href="https://chromewebstore.google.com/detail/bloom-web-clipper-save-pa/jhkhmidaakaibdbgmnpmlbbgpfofbgei?hl=en"><strong>🧩 Chrome extension</strong></a> · <a href="./README.zh.md">Chinese</a> · English
+  <a href="https://bloomtutor.app/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=bloomtutor_readme"><strong>Try Bloom online</strong></a> · <a href="https://bloomtutor.app/courses/anthropic-engineering/1?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=bloomtutor_readme"><strong>Read a free lesson</strong></a> · <a href="https://chromewebstore.google.com/detail/bloom-web-clipper-save-pa/jhkhmidaakaibdbgmnpmlbbgpfofbgei">Chrome extension</a>
 </p>
 
 <p align="center">
-  <a href="https://bloomtutor.app"><img src="assets/hero.png" alt="Bloom — from average to the top 2%" width="820"></a>
+  <a href="./README.zh.md">简体中文</a> · English
 </p>
 
 ---
 
-In 1984, educational psychologist Benjamin Bloom discovered that students receiving **one-on-one tutoring** scored **2 standard deviations (+2σ)** above the classroom average — jumping to the **top 2%**. Bloom called this the "2 Sigma Problem": the effect is proven, but personal tutors don't scale.
+Open Bloom in your browser to start a topic course or ask questions as you read your own material. Public lessons are open to anyone.
 
-**Bloom solves this with AI.** It generates a structured syllabus, delivers lessons one at a time, reads your annotations and feedback, then tailors the next lesson to your exact understanding level — just like a real tutor would.
+This repository is the open-source edition. Use it as a skill in your terminal or run the web app yourself.
 
-## Two Ways to Use
+## Two Ways to Use the Open-Source Edition
 
 | Mode | Setup | Best for |
 |------|-------|----------|
