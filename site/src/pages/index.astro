@@ -2,16 +2,22 @@
 import Base from '../layouts/Base.astro';
 
 const GITHUB = 'https://github.com/Li-Evan/BloomTutor';
+const TRACKING = '?utm_source=github_pages&utm_medium=referral&utm_campaign=bloomtutor_oss_site';
+const ONLINE = { en: 'https://bloomtutor.app/' + TRACKING, zh: 'https://bloomtutor.app/zh' + TRACKING };
+const SAMPLE = {
+  en: 'https://bloomtutor.app/courses/anthropic-engineering/1' + TRACKING,
+  zh: 'https://bloomtutor.app/zh/courses/anthropic-engineering/1' + TRACKING,
+};
 
 const COPY = {
   en: {
-    nav: { how: 'How it works', features: 'Features', science: 'The science', start: 'Quick start', start_btn: 'Get started' },
+    nav: { how: 'How it works', features: 'Features', science: 'The science', start: 'Quick start', start_btn: 'Try Bloom online' },
     hero: {
-      kicker: "BLOOM'S 2-SIGMA PROBLEM · 1984",
-      title0: 'From average',
-      title1: 'to the top 2%.',
-      sub: 'Bloom is your personal AI tutor. It designs a syllabus, teaches one lesson at a time, reads your every annotation, and reshapes the next lesson to exactly where you are.',
-      ctaPrimary: 'Get started',
+      kicker: 'OPEN-SOURCE AI TUTOR',
+      title0: 'Learn a topic,',
+      title1: 'one lesson at a time.',
+      sub: 'Bloom builds a course around what you want to learn. Ask about any passage and tell Bloom what you need in the next lesson. Read a sample in your browser, or run the open-source edition yourself.',
+      ctaPrimary: 'Read a free lesson',
       ctaSecondary: 'View on GitHub',
       curveAvg: 'Conventional class',
       curveTutored: '1-on-1 tutored',
@@ -22,7 +28,7 @@ const COPY = {
       heading: 'A proven result that never scaled.',
       p1: 'In 1984, educational psychologist Benjamin Bloom found that students who received one-on-one tutoring performed two standard deviations better than those in a conventional classroom — moving the average student into the top 2%.',
       p2: 'The catch: human tutors don’t scale. Bloom called it the “2 Sigma Problem.” The effect is real, but you can’t give every student a personal teacher.',
-      punch: 'Bloom closes the gap with AI.',
+      punch: 'That research inspired how Bloom teaches one lesson at a time.',
       statCaption: 'standard deviations above the classroom average',
     },
     how: {
@@ -73,22 +79,22 @@ const COPY = {
     },
     start: {
       label: 'QUICK START',
-      heading: 'Running in under a minute.',
-      note: 'Open http://localhost:5173, click New Course, enter a topic, and start learning.',
+      heading: 'Run Bloom locally.',
+      note: 'Open http://localhost:3000, click New Course, enter a topic, and start learning.',
       copy: 'Copy',
       copied: 'Copied',
     },
-    cta: { heading: 'Learn the way the top 2% do.', sub: 'Open source. MIT licensed. Bring your own LLM key.', primary: 'Get started', secondary: 'Star on GitHub' },
+    cta: { heading: 'See what a Bloom lesson looks like.', sub: 'Read the first lesson on context engineering. It opens without an account.', primary: 'Read the lesson', secondary: 'Star on GitHub' },
     footer: { tagline: 'Your personal AI tutor, powered by the 2-Sigma method.', repo: 'Repository', guide: 'Guide', license: 'License', rights: '© Bloom · MIT Licensed', powered: 'Powered by the 2-Sigma method' },
   },
   zh: {
-    nav: { how: '运作方式', features: '功能', science: '理论根基', start: '快速开始', start_btn: '快速开始' },
+    nav: { how: '运作方式', features: '功能', science: '理论根基', start: '快速开始', start_btn: '在线试用' },
     hero: {
-      kicker: '布卢姆 2-Sigma 问题 · 1984',
-      title0: '从平均水平',
-      title1: '到前 2%。',
-      sub: 'Bloom 是你的私人 AI 导师。它生成大纲、一次只教一课、读懂你的每一条批注，再把下一课精确地塑造到你当前的理解水平。',
-      ctaPrimary: '快速开始',
+      kicker: '开源 AI 导师',
+      title0: '一课一课',
+      title1: '学懂一个主题。',
+      sub: '告诉 Bloom 你想学什么，它会一课一课地教。哪句没懂就划出来问，也可以告诉 Bloom 下一课要怎么讲。可以在线读一课，也可以自己运行开源版。',
+      ctaPrimary: '免费读一课',
       ctaSecondary: '在 GitHub 查看',
       curveAvg: '传统课堂',
       curveTutored: '一对一辅导',
@@ -99,7 +105,7 @@ const COPY = {
       heading: '一个被证实、却从未规模化的结果。',
       p1: '1984 年，教育心理学家本杰明·布卢姆发现：接受一对一辅导的学生，成绩比传统课堂的学生高出整整两个标准差——把普通学生推到了前 2%。',
       p2: '难题在于：真人家教无法规模化。布卢姆称之为「2 Sigma 问题」——效果是真的，但你没法给每个学生都配一位私人老师。',
-      punch: 'Bloom 用 AI 补上了这道鸿沟。',
+      punch: '这项研究给了 Bloom 一课一课教的灵感。',
       statCaption: '高出课堂平均的标准差数',
     },
     how: {
@@ -150,12 +156,12 @@ const COPY = {
     },
     start: {
       label: '快速开始',
-      heading: '一分钟内跑起来。',
-      note: '打开 http://localhost:5173，点击「新建课程」，输入课题，开始学习。',
+      heading: '在自己电脑上运行 Bloom。',
+      note: '打开 http://localhost:3000，点击「新建课程」，输入课题，开始学习。',
       copy: '复制',
       copied: '已复制',
     },
-    cta: { heading: '用前 2% 的方式开始学习。', sub: '开源项目 · MIT 许可 · 自带你的 LLM Key。', primary: '快速开始', secondary: '去 GitHub 点 Star' },
+    cta: { heading: '先读一篇，看看 Bloom 怎么讲。', sub: '第一篇讲上下文工程。点开就能读。', primary: '开始阅读', secondary: '去 GitHub 点 Star' },
     footer: { tagline: '你的私人 AI 导师，由 2-Sigma 方法论驱动。', repo: '代码仓库', guide: '使用指南', license: '许可证', rights: '© Bloom · MIT 许可', powered: 'Powered by the 2-Sigma method' },
   },
 };
@@ -209,13 +215,12 @@ const emCurve = curve(meanB), emArea = area(meanB);
 
 const CODE = `git clone ${GITHUB}.git
 cd BloomTutor
-cp .env.example .env          # add your LLM_API_KEY
+make setup
+# Set LLM_API_KEY, LLM_BASE_URL and LLM_MODEL in .env
+make dev-backend
 
-# backend
-cd backend && uv sync && uv run uvicorn app.main:app --reload --port 8000
-
-# frontend (new terminal)
-cd frontend && npm install && npm run dev`;
+# In a new terminal
+make dev-frontend`;
 
 const dotGrid =
   'background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.05) 1px, transparent 0); background-size: 26px 26px;';
@@ -251,7 +256,7 @@ const dotGrid =
         <a href={GITHUB} target="_blank" rel="noreferrer" class="text-stone-300 hover:text-stone-50 transition-colors p-1.5" aria-label="GitHub">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>
         </a>
-        <a href="#start" class="bg-emerald-500 hover:bg-emerald-400 text-stone-950 font-medium text-sm px-3.5 py-1.5 rounded-lg transition-colors" data-i18n="nav.start_btn">{en.nav.start_btn}</a>
+        <a href={ONLINE.en} data-href-en={ONLINE.en} data-href-zh={ONLINE.zh} class="bg-emerald-500 hover:bg-emerald-400 text-stone-950 font-medium text-sm px-3.5 py-1.5 rounded-lg transition-colors" data-i18n="nav.start_btn">{en.nav.start_btn}</a>
       </div>
     </div>
   </header>
@@ -270,7 +275,7 @@ const dotGrid =
         </h1>
         <p class="rise mt-8 text-lg sm:text-xl text-stone-300/90 leading-relaxed max-w-2xl" style="--d:260ms" data-i18n="hero.sub">{en.hero.sub}</p>
         <div class="rise mt-10 flex flex-wrap items-center gap-4" style="--d:360ms">
-          <a href="#start" class="group bg-emerald-500 hover:bg-emerald-400 text-stone-950 font-semibold text-base px-7 py-3.5 rounded-xl transition-all hover:shadow-[0_10px_40px_-12px_rgba(52,211,153,0.6)]">
+          <a href={SAMPLE.en} data-href-en={SAMPLE.en} data-href-zh={SAMPLE.zh} class="group bg-emerald-500 hover:bg-emerald-400 text-stone-950 font-semibold text-base px-7 py-3.5 rounded-xl transition-all hover:shadow-[0_10px_40px_-12px_rgba(52,211,153,0.6)]">
             <span data-i18n="hero.ctaPrimary">{en.hero.ctaPrimary}</span>
             <span class="inline-block ml-1.5 transition-transform group-hover:translate-x-0.5">→</span>
           </a>
@@ -282,7 +287,7 @@ const dotGrid =
       </div>
       <div class="rise relative" style="--d:420ms">
         <div class="rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur-sm p-6 sm:p-9">
-          <svg viewBox={`0 0 ${W} ${H}`} class="w-full h-auto" role="img" aria-label="Two normal distributions two sigma apart">
+          <svg viewBox={`0 0 ${W} ${H}`} class="w-full h-auto" role="img" aria-label="Illustration of Benjamin Bloom’s study of human tutoring">
             <defs>
               <linearGradient id="bc-emerald" x1="0" y1="0" x2="0" y2="1">
                 <stop offset="0%" stop-color="#34d399" stop-opacity="0.45" />
@@ -468,7 +473,7 @@ const dotGrid =
         <h2 class="text-3xl sm:text-5xl font-bold tracking-[-0.03em] text-stone-950" data-i18n="cta.heading">{en.cta.heading}</h2>
         <p class="mt-4 text-emerald-950/70 text-lg" data-i18n="cta.sub">{en.cta.sub}</p>
         <div class="mt-9 flex flex-wrap items-center justify-center gap-3.5">
-          <a href="#start" class="bg-stone-950 hover:bg-stone-800 text-stone-50 font-semibold px-7 py-3.5 rounded-xl transition-colors" data-i18n="cta.primary">{en.cta.primary}</a>
+          <a href={SAMPLE.en} data-href-en={SAMPLE.en} data-href-zh={SAMPLE.zh} class="bg-stone-950 hover:bg-stone-800 text-stone-50 font-semibold px-7 py-3.5 rounded-xl transition-colors" data-i18n="cta.primary">{en.cta.primary}</a>
           <a href={GITHUB} target="_blank" rel="noreferrer" class="flex items-center gap-2 bg-white/25 hover:bg-white/40 text-stone-950 font-medium px-6 py-3.5 rounded-xl transition-colors backdrop-blur-sm">
             <svg class="w-[1.05rem] h-[1.05rem]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>
             <span data-i18n="cta.secondary">{en.cta.secondary}</span>
@@ -519,6 +524,9 @@ const dotGrid =
       document.querySelectorAll('[data-i18n]').forEach((el) => {
         const v = data[lang][el.getAttribute('data-i18n')];
         if (v != null) el.textContent = v;
+      });
+      document.querySelectorAll('[data-href-zh]').forEach((el) => {
+        el.setAttribute('href', el.getAttribute(lang === 'zh' ? 'data-href-zh' : 'data-href-en'));
       });
       document.querySelectorAll('[data-i18n-label]').forEach((el) => {
         el.textContent = lang === 'en' ? '中文' : 'EN';
